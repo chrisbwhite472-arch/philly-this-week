@@ -1,0 +1,3141 @@
+{
+"note": "Source list for the weekly guide. 'days' lists the exact dates when an event does not run every day between start and end. For other multi-day entries only the date range is known, not which days have a performance.",
+"calendar_captured": "2026-12-24",
+"events": [
+{
+"title": "Sixers vs. Rockets",
+"venue": "Xfinity Mobile Arena",
+"start": "2026-12-23",
+"end": "2026-12-23"
+},
+{
+"title": "Sixers vs. Hawks",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-04",
+"end": "2027-01-04"
+},
+{
+"title": "Sixers vs. Thunder",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-06",
+"end": "2027-01-06"
+},
+{
+"title": "Sixers vs. Heat",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-08",
+"end": "2027-01-08"
+},
+{
+"title": "Sixers vs. Wizards",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-12",
+"end": "2027-01-12"
+},
+{
+"title": "Sixers vs. Nets",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-14",
+"end": "2027-01-14"
+},
+{
+"title": "Sixers vs. Timberwolves",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-16",
+"end": "2027-01-16"
+},
+{
+"title": "Sixers vs. Pacers",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-19",
+"end": "2027-01-19"
+},
+{
+"title": "Sixers vs. Clippers",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-25",
+"end": "2027-01-25"
+},
+{
+"title": "Sixers vs. Kings",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-27",
+"end": "2027-01-27"
+},
+{
+"title": "Sixers vs. Pelicans",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-01",
+"end": "2027-02-01"
+},
+{
+"title": "Sixers vs. Pistons",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-05",
+"end": "2027-02-05"
+},
+{
+"title": "Sixers vs. Celtics",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-07",
+"end": "2027-02-07"
+},
+{
+"title": "Sixers vs. Nets",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-08",
+"end": "2027-02-08"
+},
+{
+"title": "Sixers vs. Knicks",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-11",
+"end": "2027-02-11"
+},
+{
+"title": "Sixers vs. Suns",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-17",
+"end": "2027-02-17"
+},
+{
+"title": "Sixers vs. Hornets",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-03",
+"end": "2027-03-03"
+},
+{
+"title": "Sixers vs. Lakers",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-04",
+"end": "2027-03-04"
+},
+{
+"title": "Sixers vs. Jazz",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-08",
+"end": "2027-03-08"
+},
+{
+"title": "Sixers vs. Raptors",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-15",
+"end": "2027-03-15"
+},
+{
+"title": "Sixers vs. Bulls",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-17",
+"end": "2027-03-17"
+},
+{
+"title": "Sixers vs. Spurs",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-21",
+"end": "2027-03-21"
+},
+{
+"title": "Flyers vs. Maple Leafs",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-07",
+"end": "2027-01-07"
+},
+{
+"title": "Flyers vs. Blackhawks",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-10",
+"end": "2027-01-10"
+},
+{
+"title": "Flyers vs. Canadiens",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-16",
+"end": "2027-01-16"
+},
+{
+"title": "Flyers vs. Predators",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-21",
+"end": "2027-01-21"
+},
+{
+"title": "Flyers vs. Devils",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-23",
+"end": "2027-01-23"
+},
+{
+"title": "Flyers vs. Panthers",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-26",
+"end": "2027-01-26"
+},
+{
+"title": "Flyers vs. Kings",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-28",
+"end": "2027-01-28"
+},
+{
+"title": "Flyers vs. Jets",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-01-30",
+"end": "2027-01-30"
+},
+{
+"title": "Flyers vs. Lightning",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-03",
+"end": "2027-02-03"
+},
+{
+"title": "Flyers vs. Devils",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "Flyers vs. Rangers",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "Flyers vs. Canadiens",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-22",
+"end": "2027-02-22"
+},
+{
+"title": "Flyers vs. Sabres",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-24",
+"end": "2027-02-24"
+},
+{
+"title": "Flyers vs. Sharks",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "Flyers vs. Golden Knights",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-02",
+"end": "2027-03-02"
+},
+{
+"title": "Flyers vs. Stars",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-05",
+"end": "2027-03-05"
+},
+{
+"title": "Flyers vs. Blues",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-07",
+"end": "2027-03-07"
+},
+{
+"title": "Flyers vs. Red Wings",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-16",
+"end": "2027-03-16"
+},
+{
+"title": "Flyers vs. Bruins",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-18",
+"end": "2027-03-18"
+},
+{
+"title": "Disney On Ice presents Spotlight Magic",
+"venue": "Xfinity Mobile Arena",
+"start": "2026-12-26",
+"end": "2027-01-03"
+},
+{
+"title": "Dancing with the Stars: Live!",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-04",
+"end": "2027-02-04"
+},
+{
+"title": "St. John's vs. Villanova",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-06",
+"end": "2027-02-06"
+},
+{
+"title": "PWHL Takeover Tour",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "UConn vs. Villanova",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-14",
+"end": "2027-02-14"
+},
+{
+"title": "Philly is Unrivaled",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-15",
+"end": "2027-02-15"
+},
+{
+"title": "Harlem Globetrotters",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-19",
+"end": "2027-02-19"
+},
+{
+"title": "Hans Zimmer",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-23",
+"end": "2027-02-23"
+},
+{
+"title": "Feid",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-26",
+"end": "2027-02-26"
+},
+{
+"title": "Flyers Charities Carnival",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-02-28",
+"end": "2027-02-28"
+},
+{
+"title": "Greta Van Fleet",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-10",
+"end": "2027-03-10"
+},
+{
+"title": "Gracie Abrams",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-12",
+"end": "2027-03-13",
+"days": [
+"2027-03-12",
+"2027-03-13"
+]
+},
+{
+"title": "BKFC 100",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-20",
+"end": "2027-03-20"
+},
+{
+"title": "NCAA Division I Women's Basketball Championship",
+"venue": "Xfinity Mobile Arena",
+"start": "2027-03-26",
+"end": "2027-03-29"
+},
+{
+"title": "Texans vs. Eagles",
+"venue": "Lincoln Financial Field",
+"start": "2026-12-24",
+"end": "2026-12-24"
+},
+{
+"title": "Phillies Home Opener vs. Nationals",
+"venue": "Citizens Bank Park",
+"start": "2027-04-01",
+"end": "2027-04-01"
+},
+{
+"title": "Nationals",
+"venue": "Citizens Bank Park",
+"start": "2027-04-02",
+"end": "2027-04-04"
+},
+{
+"title": "Tigers",
+"venue": "Citizens Bank Park",
+"start": "2027-04-06",
+"end": "2027-04-08"
+},
+{
+"title": "Brewers",
+"venue": "Citizens Bank Park",
+"start": "2027-04-16",
+"end": "2027-04-18"
+},
+{
+"title": "Dodgers",
+"venue": "Citizens Bank Park",
+"start": "2027-04-20",
+"end": "2027-04-22"
+},
+{
+"title": "D-backs",
+"venue": "Citizens Bank Park",
+"start": "2027-04-23",
+"end": "2027-04-26"
+},
+{
+"title": "Union vs. Chicago Fire (home opener)",
+"venue": "Subaru Park",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "Union vs. New England Revolution",
+"venue": "Subaru Park",
+"start": "2027-03-13",
+"end": "2027-03-13"
+},
+{
+"title": "Union vs. CF Montreal",
+"venue": "Subaru Park",
+"start": "2027-03-17",
+"end": "2027-03-17"
+},
+{
+"title": "Charlotte FC",
+"venue": "Subaru Park",
+"start": "2027-03-27",
+"end": "2027-03-27"
+},
+{
+"title": "FC Cincinnati",
+"venue": "Subaru Park",
+"start": "2027-04-03",
+"end": "2027-04-03"
+},
+{
+"title": "New York Red Bulls",
+"venue": "Subaru Park",
+"start": "2027-04-21",
+"end": "2027-04-21"
+},
+{
+"title": "Nashville SC",
+"venue": "Subaru Park",
+"start": "2027-05-01",
+"end": "2027-05-01"
+},
+{
+"title": "Temple Women's Basketball vs. UNC Charlotte",
+"venue": "Liacouras Center",
+"start": "2026-12-30",
+"end": "2026-12-30"
+},
+{
+"title": "Letterkenny Live",
+"venue": "Liacouras Center",
+"start": "2027-02-11",
+"end": "2027-02-11"
+},
+{
+"title": "Harlem Globetrotters",
+"venue": "Liacouras Center",
+"start": "2027-02-15",
+"end": "2027-02-15"
+},
+{
+"title": "We Them Ones Comedy Tour",
+"venue": "Liacouras Center",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "Temple vs. UTSA",
+"venue": "Liacouras Center",
+"start": "2027-01-02",
+"end": "2027-01-02"
+},
+{
+"title": "Temple vs. UAB",
+"venue": "Liacouras Center",
+"start": "2027-01-05",
+"end": "2027-01-05"
+},
+{
+"title": "Temple vs. South Florida",
+"venue": "Liacouras Center",
+"start": "2027-01-14",
+"end": "2027-01-14"
+},
+{
+"title": "Temple vs. Rice",
+"venue": "Liacouras Center",
+"start": "2027-01-17",
+"end": "2027-01-17"
+},
+{
+"title": "Temple vs. Tulsa",
+"venue": "Liacouras Center",
+"start": "2027-01-28",
+"end": "2027-01-28"
+},
+{
+"title": "Temple vs. East Carolina",
+"venue": "Liacouras Center",
+"start": "2027-02-07",
+"end": "2027-02-07"
+},
+{
+"title": "Temple vs. Wichita State",
+"venue": "Liacouras Center",
+"start": "2027-02-21",
+"end": "2027-02-21"
+},
+{
+"title": "Temple vs. Tulane",
+"venue": "Liacouras Center",
+"start": "2027-02-24",
+"end": "2027-02-24"
+},
+{
+"title": "Temple vs. Memphis",
+"venue": "Liacouras Center",
+"start": "2027-03-04",
+"end": "2027-03-04"
+},
+{
+"title": "Villanova vs. FDU",
+"venue": "Finneran Pavilion",
+"start": "2026-12-29",
+"end": "2026-12-29"
+},
+{
+"title": "Villanova vs. Marquette",
+"venue": "Finneran Pavilion",
+"start": "2027-01-09",
+"end": "2027-01-09"
+},
+{
+"title": "Villanova vs. Seton Hall",
+"venue": "Finneran Pavilion",
+"start": "2027-01-12",
+"end": "2027-01-12"
+},
+{
+"title": "Villanova vs. Xavier",
+"venue": "Finneran Pavilion",
+"start": "2027-01-19",
+"end": "2027-01-19"
+},
+{
+"title": "Villanova vs. Creighton",
+"venue": "Finneran Pavilion",
+"start": "2027-01-27",
+"end": "2027-01-27"
+},
+{
+"title": "Villanova vs. Butler",
+"venue": "Finneran Pavilion",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "Villanova vs. DePaul",
+"venue": "Finneran Pavilion",
+"start": "2027-03-03",
+"end": "2027-03-03"
+},
+{
+"title": "Villanova vs. Georgetown",
+"venue": "Finneran Pavilion",
+"start": "2027-03-06",
+"end": "2027-03-06"
+},
+{
+"title": "Penn vs. Harvard",
+"venue": "The Palestra",
+"start": "2027-01-16",
+"end": "2027-01-16"
+},
+{
+"title": "Penn vs. Dartmouth",
+"venue": "The Palestra",
+"start": "2027-01-18",
+"end": "2027-01-18"
+},
+{
+"title": "Penn vs. Cornell",
+"venue": "The Palestra",
+"start": "2027-01-29",
+"end": "2027-01-29"
+},
+{
+"title": "Penn vs. Columbia",
+"venue": "The Palestra",
+"start": "2027-01-30",
+"end": "2027-01-30"
+},
+{
+"title": "Penn vs. Princeton",
+"venue": "The Palestra",
+"start": "2027-02-06",
+"end": "2027-02-06"
+},
+{
+"title": "Penn vs. Yale",
+"venue": "The Palestra",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "Penn vs. Brown",
+"venue": "The Palestra",
+"start": "2027-03-05",
+"end": "2027-03-05"
+},
+{
+"title": "Drexel vs. Cairn",
+"venue": "Daskalakis Athletic Center",
+"start": "2026-12-28",
+"end": "2026-12-28"
+},
+{
+"title": "Drexel vs. Charleston",
+"venue": "Daskalakis Athletic Center",
+"start": "2027-01-07",
+"end": "2027-01-07"
+},
+{
+"title": "Drexel vs. Northeastern",
+"venue": "Daskalakis Athletic Center",
+"start": "2027-01-14",
+"end": "2027-01-14"
+},
+{
+"title": "Drexel vs. North Carolina A&T",
+"venue": "Daskalakis Athletic Center",
+"start": "2027-01-23",
+"end": "2027-01-23"
+},
+{
+"title": "Drexel vs. Towson",
+"venue": "Daskalakis Athletic Center",
+"start": "2027-01-28",
+"end": "2027-01-28"
+},
+{
+"title": "Drexel vs. Monmouth",
+"venue": "Daskalakis Athletic Center",
+"start": "2027-02-08",
+"end": "2027-02-08"
+},
+{
+"title": "Drexel vs. UNCW",
+"venue": "Daskalakis Athletic Center",
+"start": "2027-02-18",
+"end": "2027-02-18"
+},
+{
+"title": "Drexel vs. Elon",
+"venue": "Daskalakis Athletic Center",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "Drexel vs. Stony Brook",
+"venue": "Daskalakis Athletic Center",
+"start": "2027-02-25",
+"end": "2027-02-25"
+},
+{
+"title": "Drexel vs. Hofstra",
+"venue": "Daskalakis Athletic Center",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "La Salle vs. Fordham",
+"venue": "John E. Glaser Arena",
+"start": "2027-01-02",
+"end": "2027-01-02"
+},
+{
+"title": "La Salle vs. George Washington",
+"venue": "John E. Glaser Arena",
+"start": "2027-01-06",
+"end": "2027-01-06"
+},
+{
+"title": "La Salle vs. Saint Louis",
+"venue": "John E. Glaser Arena",
+"start": "2027-01-20",
+"end": "2027-01-20"
+},
+{
+"title": "La Salle vs. Davidson",
+"venue": "John E. Glaser Arena",
+"start": "2027-01-23",
+"end": "2027-01-23"
+},
+{
+"title": "La Salle vs. Rhode Island",
+"venue": "John E. Glaser Arena",
+"start": "2027-01-30",
+"end": "2027-01-30"
+},
+{
+"title": "La Salle vs. Duquesne",
+"venue": "John E. Glaser Arena",
+"start": "2027-02-10",
+"end": "2027-02-10"
+},
+{
+"title": "La Salle vs. Loyola Chicago",
+"venue": "John E. Glaser Arena",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "La Salle vs. Richmond",
+"venue": "John E. Glaser Arena",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "La Salle vs. Saint Joseph's",
+"venue": "John E. Glaser Arena",
+"start": "2027-03-06",
+"end": "2027-03-06"
+},
+{
+"title": "Saint Joseph's vs. Rhode Island",
+"venue": "Michael J. Hagan '85 Arena",
+"start": "2026-12-30",
+"end": "2026-12-30"
+},
+{
+"title": "Saint Joseph's vs. George Mason",
+"venue": "Michael J. Hagan '85 Arena",
+"start": "2027-01-09",
+"end": "2027-01-09"
+},
+{
+"title": "Saint Joseph's vs. VCU",
+"venue": "Michael J. Hagan '85 Arena",
+"start": "2027-01-18",
+"end": "2027-01-18"
+},
+{
+"title": "Saint Joseph's vs. Saint Louis",
+"venue": "Michael J. Hagan '85 Arena",
+"start": "2027-01-23",
+"end": "2027-01-23"
+},
+{
+"title": "Saint Joseph's vs. La Salle",
+"venue": "Michael J. Hagan '85 Arena",
+"start": "2027-02-06",
+"end": "2027-02-06"
+},
+{
+"title": "Saint Joseph's vs. Fordham",
+"venue": "Michael J. Hagan '85 Arena",
+"start": "2027-02-09",
+"end": "2027-02-09"
+},
+{
+"title": "Saint Joseph's vs. Loyola Chicago",
+"venue": "Michael J. Hagan '85 Arena",
+"start": "2027-02-16",
+"end": "2027-02-16"
+},
+{
+"title": "Saint Joseph's vs. Davidson",
+"venue": "Michael J. Hagan '85 Arena",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "Saint Joseph's vs. Richmond",
+"venue": "Michael J. Hagan '85 Arena",
+"start": "2027-03-03",
+"end": "2027-03-03"
+},
+{
+"title": "Philadelphia Tattoo Arts Festival",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-01-08",
+"end": "2027-01-10"
+},
+{
+"title": "Philadelphia Intl. Auto Show",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-01-16",
+"end": "2027-01-24"
+},
+{
+"title": "Pennsylvania Bridal and Wedding Expo",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-01-30",
+"end": "2027-01-31"
+},
+{
+"title": "Xcel Philadelphia",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-01-30",
+"end": "2027-01-31"
+},
+{
+"title": "American Physical Therapy Association Annual",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-02-04",
+"end": "2027-02-06"
+},
+{
+"title": "African American Children's Book Fair",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-02-06",
+"end": "2027-02-06"
+},
+{
+"title": "Society for Personality & Social Psychology Annual Convention",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-02-11",
+"end": "2027-02-13"
+},
+{
+"title": "Biophysical Society",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-02-20",
+"end": "2027-02-24"
+},
+{
+"title": "American Society of Civil Engineers Annual Convention",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-03-01",
+"end": "2027-03-05"
+},
+{
+"title": "Philadelphia Flower Show",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-03-13",
+"end": "2027-03-21"
+},
+{
+"title": "World Oddities Expo",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-04-03",
+"end": "2027-04-04"
+},
+{
+"title": "AORN Global Surgical Conference",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-04-10",
+"end": "2027-04-13"
+},
+{
+"title": "National Jazz Festival",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-04-17",
+"end": "2027-04-17"
+},
+{
+"title": "Philadelphia Spring Home Show",
+"venue": "Pennsylvania Convention Center",
+"start": "2027-04-24",
+"end": "2027-04-25"
+},
+{
+"title": "Center Court First Serve",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-01-02",
+"end": "2027-01-02"
+},
+{
+"title": "Zarko Mitov Memorial Invitational",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-01-08",
+"end": "2027-01-08"
+},
+{
+"title": "Philadelphia Fishing Show",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-01-08",
+"end": "2027-01-08"
+},
+{
+"title": "Greenberg's Train and Toy Show",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-01-09",
+"end": "2027-01-09"
+},
+{
+"title": "Philadelphia Area Gaming Expo",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-01-14",
+"end": "2027-01-14"
+},
+{
+"title": "Center Court Mid Atlantic Opener",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-01-16",
+"end": "2027-01-16"
+},
+{
+"title": "Motorsports Racecar and Trade Show",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-01-22",
+"end": "2027-01-22"
+},
+{
+"title": "Chocolate Wine and Whiskey Festival",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-01-23",
+"end": "2027-01-23"
+},
+{
+"title": "Cheersport Oaks Classic",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-01-30",
+"end": "2027-01-30"
+},
+{
+"title": "Philadelphia Gift Show",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-01-31",
+"end": "2027-01-31"
+},
+{
+"title": "Philadelphia Golf Show",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-02-05",
+"end": "2027-02-05"
+},
+{
+"title": "Plantella",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-02-06",
+"end": "2027-02-07"
+},
+{
+"title": "Inter County Wrestling League Championships",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-02-13",
+"end": "2027-02-14"
+},
+{
+"title": "Philly Home and Garden Show",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-02-19",
+"end": "2027-02-21"
+},
+{
+"title": "Jurassic Quest",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-02-26",
+"end": "2027-02-28"
+},
+{
+"title": "Philadelphia Pet Expo",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-03-05",
+"end": "2027-03-07"
+},
+{
+"title": "Philly Show Sports Card and Memorabilia Show",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-03-05",
+"end": "2027-03-07"
+},
+{
+"title": "Philly Boat Show",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-03-12",
+"end": "2027-03-12"
+},
+{
+"title": "Antique and Collector Fair",
+"venue": "The Greater Philadelphia Expo Center",
+"start": "2027-03-12",
+"end": "2027-03-13"
+},
+{
+"title": "Pete Holmes",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-01-15",
+"end": "2027-01-15"
+},
+{
+"title": "Bee Gees Gold",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-01-16",
+"end": "2027-01-16"
+},
+{
+"title": "Ashanti",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-01-22",
+"end": "2027-01-22"
+},
+{
+"title": "Almost Queen",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-01-23",
+"end": "2027-01-23"
+},
+{
+"title": "Grace Potter & The Trespassers",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-01-29",
+"end": "2027-01-29"
+},
+{
+"title": "David Spade",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-01-30",
+"end": "2027-01-30"
+},
+{
+"title": "Behind The Apple: The Untold Stories of New York",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-02-05",
+"end": "2027-02-05"
+},
+{
+"title": "Matt Mathews (two shows)",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-02-06",
+"end": "2027-02-06"
+},
+{
+"title": "The Magic of Manilow",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-02-12",
+"end": "2027-02-12"
+},
+{
+"title": "Steve-O",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "Scotty McCreery",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-02-26",
+"end": "2027-02-26"
+},
+{
+"title": "Bachman-Turner Overdrive",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "Michael Blaustein",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-03-06",
+"end": "2027-03-06"
+},
+{
+"title": "Blackberry Smoke",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-03-12",
+"end": "2027-03-12"
+},
+{
+"title": "Anthony Rodia",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-03-13",
+"end": "2027-03-13"
+},
+{
+"title": "Kathleen Madigan",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-03-19",
+"end": "2027-03-20",
+"days": [
+"2027-03-19",
+"2027-03-20"
+]
+},
+{
+"title": "Atsuko Okatsuka",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-03-26",
+"end": "2027-03-26"
+},
+{
+"title": "Todd Rundgren",
+"venue": "Xcite Center at Parx Casino",
+"start": "2027-03-27",
+"end": "2027-03-27"
+},
+{
+"title": "Philadelphia Ballet, The Nutcracker",
+"venue": "Academy of Music",
+"start": "2026-12-04",
+"end": "2026-12-31"
+},
+{
+"title": "Alicia Keys' Hell's Kitchen",
+"venue": "Academy of Music",
+"start": "2027-01-05",
+"end": "2027-01-17"
+},
+{
+"title": "Opera Philadelphia, Let 'Em Eat Cake",
+"venue": "Academy of Music",
+"start": "2027-01-29",
+"end": "2027-01-31"
+},
+{
+"title": "Waitress",
+"venue": "Academy of Music",
+"start": "2027-02-09",
+"end": "2027-02-14"
+},
+{
+"title": "PAW Patrol Live!",
+"venue": "Academy of Music",
+"start": "2027-02-20",
+"end": "2027-02-21"
+},
+{
+"title": "Alvin Ailey American Dance Theater",
+"venue": "Academy of Music",
+"start": "2027-02-26",
+"end": "2027-02-28"
+},
+{
+"title": "Philadelphia Ballet, Cinderella",
+"venue": "Academy of Music",
+"start": "2027-03-04",
+"end": "2027-03-14"
+},
+{
+"title": "Maybe Happy Ending",
+"venue": "Academy of Music",
+"start": "2027-03-23",
+"end": "2027-04-04"
+},
+{
+"title": "STOMP",
+"venue": "Miller Theater",
+"start": "2026-12-29",
+"end": "2027-01-03"
+},
+{
+"title": "Yohay Sponder",
+"venue": "Miller Theater",
+"start": "2027-02-18",
+"end": "2027-02-18"
+},
+{
+"title": "Jimmy O",
+"venue": "Miller Theater",
+"start": "2027-02-25",
+"end": "2027-02-25"
+},
+{
+"title": "Black Panther in Concert",
+"venue": "Miller Theater",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "Professor Brian Cox",
+"venue": "Miller Theater",
+"start": "2027-03-02",
+"end": "2027-03-02"
+},
+{
+"title": "Riverdance 30",
+"venue": "Miller Theater",
+"start": "2027-03-04",
+"end": "2027-03-07"
+},
+{
+"title": "Oh, Mary!",
+"venue": "Miller Theater",
+"start": "2027-03-09",
+"end": "2027-03-14"
+},
+{
+"title": "Sonic Live in Concert",
+"venue": "Miller Theater",
+"start": "2027-03-18",
+"end": "2027-03-18"
+},
+{
+"title": "The Book of Mormon",
+"venue": "Forrest Theatre",
+"start": "2027-01-26",
+"end": "2027-01-31"
+},
+{
+"title": "The Who's Tommy",
+"venue": "Forrest Theatre",
+"start": "2027-04-13",
+"end": "2027-04-18"
+},
+{
+"title": "New Year's Eve Celebration",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2026-12-31",
+"end": "2026-12-31"
+},
+{
+"title": "Wonderful Waltzes",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-01-02",
+"end": "2027-01-02"
+},
+{
+"title": "Samara Joy with The Philadelphia Orchestra",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-01-05",
+"end": "2027-01-05"
+},
+{
+"title": "Seong-Jin Cho Plays Rachmaninoff",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-01-09",
+"end": "2027-01-10"
+},
+{
+"title": "Orchestra After 5",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-01-14",
+"end": "2027-01-14"
+},
+{
+"title": "Mozart and Schumann",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-01-15",
+"end": "2027-01-16"
+},
+{
+"title": "Martin Luther King, Jr., Tribute Concert (free)",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-01-18",
+"end": "2027-01-18"
+},
+{
+"title": "Spring Festival",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-01-19",
+"end": "2027-01-19"
+},
+{
+"title": "Star Wars: A New Hope in Concert",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-01-21",
+"end": "2027-01-23"
+},
+{
+"title": "PYO Music Institute Showcase",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-01-24",
+"end": "2027-01-24"
+},
+{
+"title": "Speakers Series, Andrew Ross Sorkin",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-01-25",
+"end": "2027-01-25"
+},
+{
+"title": "Simon Rattle Leads Debussy and Ravel",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-01-28",
+"end": "2027-01-30"
+},
+{
+"title": "Yannick Conducts Beethoven's \"Pastoral\"",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-02-05",
+"end": "2027-02-07"
+},
+{
+"title": "Speakers Series, Charles F",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-02-08",
+"end": "2027-02-08"
+},
+{
+"title": "Beethoven and Dvorak",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-02-11",
+"end": "2027-02-13"
+},
+{
+"title": "Gregory Porter",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-02-15",
+"end": "2027-02-15"
+},
+{
+"title": "Beethoven's \"Eroica\"",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-02-18",
+"end": "2027-02-20"
+},
+{
+"title": "Peter and the Wolf",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "The Party",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-02-25",
+"end": "2027-02-27"
+},
+{
+"title": "Philadelphia Youth Orchestra",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-02-28",
+"end": "2027-02-28"
+},
+{
+"title": "Joe Hisaishi in Concert",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-03-05",
+"end": "2027-03-07"
+},
+{
+"title": "The Planets with Yannick",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-03-13",
+"end": "2027-03-13"
+},
+{
+"title": "Curtis Symphony Orchestra",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-03-14",
+"end": "2027-03-14"
+},
+{
+"title": "Wagner and Bruckner",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-03-19",
+"end": "2027-03-21"
+},
+{
+"title": "Speakers Series, Nicholas Burns",
+"venue": "Kimmel Center, Marian Anderson Hall",
+"start": "2027-03-22",
+"end": "2027-03-22"
+},
+{
+"title": "Jeremy Denk",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-01-13",
+"end": "2027-01-13"
+},
+{
+"title": "Hold On To Your Butts",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-01-14",
+"end": "2027-01-14"
+},
+{
+"title": "Takacs Quartet",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-01-20",
+"end": "2027-01-20"
+},
+{
+"title": "VoxAmaDeus",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-01-22",
+"end": "2027-01-22"
+},
+{
+"title": "Inon Barnatan",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-01-29",
+"end": "2027-01-29"
+},
+{
+"title": "Works by Robert and Clara Schumann",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-01-31",
+"end": "2027-01-31"
+},
+{
+"title": "Midori",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-02-11",
+"end": "2027-02-11"
+},
+{
+"title": "Sullivan Fortner Trio",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "Dover Quartet",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-02-17",
+"end": "2027-02-17"
+},
+{
+"title": "Ariadne Greif",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-02-19",
+"end": "2027-02-19"
+},
+{
+"title": "Ambrose Akinmusire",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-02-25",
+"end": "2027-02-25"
+},
+{
+"title": "Gary Gulman",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-02-26",
+"end": "2027-02-28"
+},
+{
+"title": "Philadelphia Sinfonia",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-02-28",
+"end": "2027-02-28"
+},
+{
+"title": "Trio Afiori",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-03-01",
+"end": "2027-03-01"
+},
+{
+"title": "Chiaroscuro Quartet",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-03-05",
+"end": "2027-03-05"
+},
+{
+"title": "Philadelphia Young Artists Orchestra",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-03-07",
+"end": "2027-03-07"
+},
+{
+"title": "Richard Goode",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-03-12",
+"end": "2027-03-12"
+},
+{
+"title": "Nish Kumar",
+"venue": "Kimmel Center, Perelman Theater",
+"start": "2027-03-13",
+"end": "2027-03-13"
+},
+{
+"title": "Disney's Frozen",
+"venue": "Walnut Street Theatre",
+"start": "2026-11-17",
+"end": "2027-01-03"
+},
+{
+"title": "Glengarry Glen Ross",
+"venue": "Walnut Street Theatre",
+"start": "2027-01-12",
+"end": "2027-02-14"
+},
+{
+"title": "Present Laughter",
+"venue": "Walnut Street Theatre",
+"start": "2027-02-23",
+"end": "2027-03-28"
+},
+{
+"title": "The Wonderful Wizard of Oz",
+"venue": "Arden Theatre Company",
+"start": "2026-11-25",
+"end": "2027-01-17"
+},
+{
+"title": "Native Gardens",
+"venue": "Arden Theatre Company",
+"start": "2027-01-21",
+"end": "2027-03-07"
+},
+{
+"title": "John Proctor is the Villain",
+"venue": "Arden Theatre Company",
+"start": "2027-02-25",
+"end": "2027-03-28"
+},
+{
+"title": "Hamlet",
+"venue": "Lantern Theater Company",
+"start": "2027-01-30",
+"end": "2027-03-14"
+},
+{
+"title": "This Is The Week That Is!",
+"venue": "Plays and Players Theatre",
+"start": "2026-11-27",
+"end": "2027-01-03"
+},
+{
+"title": "Cirque Eloize",
+"venue": "Penn Live Arts",
+"start": "2027-01-23",
+"end": "2027-01-23"
+},
+{
+"title": "Delbert Anderson Quartet",
+"venue": "Penn Live Arts",
+"start": "2027-01-24",
+"end": "2027-01-24"
+},
+{
+"title": "Dayme Arocena",
+"venue": "Penn Live Arts",
+"start": "2027-01-29",
+"end": "2027-01-29"
+},
+{
+"title": "Branford Marsalis & Dianne Reeves",
+"venue": "Penn Live Arts",
+"start": "2027-02-05",
+"end": "2027-02-05"
+},
+{
+"title": "Third Coast Percussion & Glenn Kotche",
+"venue": "Penn Live Arts",
+"start": "2027-02-07",
+"end": "2027-02-07"
+},
+{
+"title": "Dallahan",
+"venue": "Penn Live Arts",
+"start": "2027-02-11",
+"end": "2027-02-11"
+},
+{
+"title": "Martin Hayes Duo",
+"venue": "Penn Live Arts",
+"start": "2027-02-12",
+"end": "2027-02-12"
+},
+{
+"title": "Bela Fleck & Martin Hayes",
+"venue": "Penn Live Arts",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "Tall Stories Theatre Company",
+"venue": "Penn Live Arts",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "Nora Brown with Stephanie Coleman",
+"venue": "Penn Live Arts",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "Black Grace",
+"venue": "Penn Live Arts",
+"start": "2027-02-19",
+"end": "2027-02-19"
+},
+{
+"title": "I Fagiolini",
+"venue": "Penn Live Arts",
+"start": "2027-02-25",
+"end": "2027-02-25"
+},
+{
+"title": "Dan Blacksberg's Freilachs Music",
+"venue": "Penn Live Arts",
+"start": "2027-03-07",
+"end": "2027-03-07"
+},
+{
+"title": "123 Andres",
+"venue": "Penn Live Arts",
+"start": "2027-03-07",
+"end": "2027-03-08",
+"days": [
+"2027-03-07",
+"2027-03-08"
+]
+},
+{
+"title": "Ladysmith Black Mambazo",
+"venue": "Penn Live Arts",
+"start": "2027-03-07",
+"end": "2027-03-07"
+},
+{
+"title": "Mermaid Theatre of Nova Scotia",
+"venue": "Penn Live Arts",
+"start": "2027-03-07",
+"end": "2027-03-07"
+},
+{
+"title": "TheaterWorksUSA",
+"venue": "Penn Live Arts",
+"start": "2027-03-09",
+"end": "2027-03-09"
+},
+{
+"title": "Les Ballets Trockadero de Monte Carlo",
+"venue": "Penn Live Arts",
+"start": "2027-03-12",
+"end": "2027-03-12"
+},
+{
+"title": "Allison Zuckerman",
+"venue": "Penn Live Arts",
+"start": "2027-03-18",
+"end": "2027-03-18"
+},
+{
+"title": "Endea Owens & The Cookout",
+"venue": "Penn Live Arts",
+"start": "2027-03-18",
+"end": "2027-03-18"
+},
+{
+"title": "Irving Berlin's Holiday Inn",
+"venue": "Bucks County Playhouse",
+"start": "2026-11-19",
+"end": "2027-01-03"
+},
+{
+"title": "Gutenberg the Musical",
+"venue": "Bucks County Playhouse",
+"start": "2027-02-18",
+"end": "2027-03-21"
+},
+{
+"title": "Cinderella: A Musical Panto",
+"venue": "People's Light",
+"start": "2026-11-18",
+"end": "2027-01-03"
+},
+{
+"title": "A Little Night of Music (dinner and performance)",
+"venue": "People's Light",
+"start": "2027-01-15",
+"end": "2027-01-15"
+},
+{
+"title": "Flight Nights",
+"venue": "People's Light",
+"start": "2027-02-17",
+"end": "2027-02-17"
+},
+{
+"title": "The Department of Small Things",
+"venue": "People's Light",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "From Seed to Blossom",
+"venue": "People's Light",
+"start": "2027-03-08",
+"end": "2027-03-08"
+},
+{
+"title": "'Twas the Night Before... by Cirque du Soleil",
+"venue": "The Met",
+"start": "2026-12-23",
+"end": "2026-12-27"
+},
+{
+"title": "Stella Lefty",
+"venue": "The Met",
+"start": "2027-01-22",
+"end": "2027-01-22"
+},
+{
+"title": "Vir Das",
+"venue": "The Met",
+"start": "2027-01-29",
+"end": "2027-01-29"
+},
+{
+"title": "Nurse John",
+"venue": "The Met",
+"start": "2027-02-05",
+"end": "2027-02-05"
+},
+{
+"title": "Aries Spears",
+"venue": "The Met",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "FLO",
+"venue": "The Met",
+"start": "2027-02-16",
+"end": "2027-02-16"
+},
+{
+"title": "Remi Wolf",
+"venue": "The Met",
+"start": "2027-02-26",
+"end": "2027-02-26"
+},
+{
+"title": "Lea Michele & Aaron Tveit",
+"venue": "The Met",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "Meshuggah",
+"venue": "The Met",
+"start": "2027-03-02",
+"end": "2027-03-02"
+},
+{
+"title": "The Legend of Korra in Concert",
+"venue": "The Met",
+"start": "2027-03-03",
+"end": "2027-03-03"
+},
+{
+"title": "Lake Street Dive",
+"venue": "The Met",
+"start": "2027-03-09",
+"end": "2027-03-09"
+},
+{
+"title": "Tank",
+"venue": "The Met",
+"start": "2027-03-13",
+"end": "2027-03-13"
+},
+{
+"title": "Eric Andre",
+"venue": "The Met",
+"start": "2027-03-20",
+"end": "2027-03-20"
+},
+{
+"title": "Interpol",
+"venue": "The Met",
+"start": "2027-03-26",
+"end": "2027-03-26"
+},
+{
+"title": "Aaron Chen",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-01-23",
+"end": "2027-01-23"
+},
+{
+"title": "Peter Antoniou",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-01-31",
+"end": "2027-01-31"
+},
+{
+"title": "Dylan Scott",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-02-04",
+"end": "2027-02-04"
+},
+{
+"title": "State Radio",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-02-05",
+"end": "2027-02-05"
+},
+{
+"title": "Liquid Stranger",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-02-06",
+"end": "2027-02-06"
+},
+{
+"title": "Alan Walker",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-02-09",
+"end": "2027-02-09"
+},
+{
+"title": "Chelsea Cutler",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-02-10",
+"end": "2027-02-10"
+},
+{
+"title": "Greensky Bluegrass",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-02-12",
+"end": "2027-02-12"
+},
+{
+"title": "2hollis",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-02-16",
+"end": "2027-02-16"
+},
+{
+"title": "Sammy Rae & The Friends",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-02-17",
+"end": "2027-02-17"
+},
+{
+"title": "Alleycvt",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-02-18",
+"end": "2027-02-18"
+},
+{
+"title": "Cory Wong featuring dodie",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-02-26",
+"end": "2027-02-26"
+},
+{
+"title": "Buffalo Traffic Jam",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "Polyphia",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-03-05",
+"end": "2027-03-05"
+},
+{
+"title": "Small Town Murder",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-03-06",
+"end": "2027-03-06"
+},
+{
+"title": "Darcy & Jer",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-03-09",
+"end": "2027-03-09"
+},
+{
+"title": "LSDream",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-03-12",
+"end": "2027-03-12"
+},
+{
+"title": "Lucky Daye",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-03-13",
+"end": "2027-03-13"
+},
+{
+"title": "Dei V",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-03-17",
+"end": "2027-03-17"
+},
+{
+"title": "Dayseeker",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-03-19",
+"end": "2027-03-19"
+},
+{
+"title": "Dashboard Confessional",
+"venue": "The Fillmore Philadelphia",
+"start": "2027-03-21",
+"end": "2027-03-21"
+},
+{
+"title": "EVNNE",
+"venue": "Theatre of Living Arts",
+"start": "2027-01-26",
+"end": "2027-01-26"
+},
+{
+"title": "Shrek Rave (21+)",
+"venue": "Theatre of Living Arts",
+"start": "2027-01-30",
+"end": "2027-01-30"
+},
+{
+"title": "Ibeyi",
+"venue": "Theatre of Living Arts",
+"start": "2027-02-09",
+"end": "2027-02-09"
+},
+{
+"title": "James Marriott",
+"venue": "Theatre of Living Arts",
+"start": "2027-02-12",
+"end": "2027-02-12"
+},
+{
+"title": "Pradabagshawty x Diamond*",
+"venue": "Theatre of Living Arts",
+"start": "2027-02-21",
+"end": "2027-02-21"
+},
+{
+"title": "Mya",
+"venue": "Theatre of Living Arts",
+"start": "2027-02-25",
+"end": "2027-02-25"
+},
+{
+"title": "Electric Feels",
+"venue": "Theatre of Living Arts",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "The Mary Wallopers",
+"venue": "Theatre of Living Arts",
+"start": "2027-03-04",
+"end": "2027-03-04"
+},
+{
+"title": "Dylan Marlowe",
+"venue": "Theatre of Living Arts",
+"start": "2027-03-11",
+"end": "2027-03-11"
+},
+{
+"title": "Lennon Stella",
+"venue": "Theatre of Living Arts",
+"start": "2027-03-19",
+"end": "2027-03-19"
+},
+{
+"title": "Wasia Project",
+"venue": "Theatre of Living Arts",
+"start": "2027-03-20",
+"end": "2027-03-20"
+},
+{
+"title": "Dark Star Orchestra",
+"venue": "Franklin Music Hall",
+"start": "2026-12-30",
+"end": "2026-12-30"
+},
+{
+"title": "Twinsick (18+)",
+"venue": "Franklin Music Hall",
+"start": "2027-01-29",
+"end": "2027-01-29"
+},
+{
+"title": "Chvrches",
+"venue": "Franklin Music Hall",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "Ashe",
+"venue": "Franklin Music Hall",
+"start": "2027-03-14",
+"end": "2027-03-14"
+},
+{
+"title": "Boy Throb",
+"venue": "Franklin Music Hall",
+"start": "2027-03-18",
+"end": "2027-03-18"
+},
+{
+"title": "Currents",
+"venue": "Franklin Music Hall",
+"start": "2027-03-20",
+"end": "2027-03-20"
+},
+{
+"title": "Submersion NYE 2026",
+"venue": "Union Transfer",
+"start": "2026-12-31",
+"end": "2026-12-31"
+},
+{
+"title": "Dumb Nathan Fielder Rave (21+)",
+"venue": "Union Transfer",
+"start": "2027-01-22",
+"end": "2027-01-22"
+},
+{
+"title": "Puzzle",
+"venue": "Union Transfer",
+"start": "2027-01-23",
+"end": "2027-01-23"
+},
+{
+"title": "Feeble Little Horse",
+"venue": "Union Transfer",
+"start": "2027-02-05",
+"end": "2027-02-05"
+},
+{
+"title": "Dinosaur Jr",
+"venue": "Union Transfer",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "Babyfxce E",
+"venue": "Union Transfer",
+"start": "2027-02-16",
+"end": "2027-02-16"
+},
+{
+"title": "There, There (Radiohead tribute)",
+"venue": "Union Transfer",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "Blameless: The Tour with Jackie Hill Perry",
+"venue": "Union Transfer",
+"start": "2027-02-23",
+"end": "2027-02-23"
+},
+{
+"title": "Vacations",
+"venue": "Union Transfer",
+"start": "2027-02-26",
+"end": "2027-02-26"
+},
+{
+"title": "Michael Shannon & Jason Narducy play R.E.M",
+"venue": "Union Transfer",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "Ladytron",
+"venue": "Union Transfer",
+"start": "2027-03-04",
+"end": "2027-03-04"
+},
+{
+"title": "Mei Semones",
+"venue": "Union Transfer",
+"start": "2027-03-05",
+"end": "2027-03-05"
+},
+{
+"title": "Twin Temple",
+"venue": "Union Transfer",
+"start": "2027-03-06",
+"end": "2027-03-06"
+},
+{
+"title": "Silversun Pickups",
+"venue": "Union Transfer",
+"start": "2027-03-07",
+"end": "2027-03-07"
+},
+{
+"title": "Blondshell",
+"venue": "Union Transfer",
+"start": "2027-03-14",
+"end": "2027-03-14"
+},
+{
+"title": "Hurray for the Riff Raff",
+"venue": "Union Transfer",
+"start": "2027-03-18",
+"end": "2027-03-18"
+},
+{
+"title": "Gang of Youths",
+"venue": "Union Transfer",
+"start": "2027-03-21",
+"end": "2027-03-21"
+},
+{
+"title": "Bollywood New Year's Eve",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2026-12-31",
+"end": "2026-12-31"
+},
+{
+"title": "Fat Mezz (21+)",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-01-15",
+"end": "2027-01-15"
+},
+{
+"title": "Hazy Cosmic Jive",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-01-16",
+"end": "2027-01-16"
+},
+{
+"title": "The Womack Sisters",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-01-22",
+"end": "2027-01-22"
+},
+{
+"title": "Broadway Does Punk",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-01-23",
+"end": "2027-01-23"
+},
+{
+"title": "Wonho",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-01-27",
+"end": "2027-01-27"
+},
+{
+"title": "Infected Mushroom",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-01-28",
+"end": "2027-01-28"
+},
+{
+"title": "Kur",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-01-30",
+"end": "2027-01-30"
+},
+{
+"title": "Kawaii Rave (18+)",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-02-06",
+"end": "2027-02-06"
+},
+{
+"title": "Penelope Road",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-02-09",
+"end": "2027-02-09"
+},
+{
+"title": "Dogpark",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-02-11",
+"end": "2027-02-11"
+},
+{
+"title": "Shot of Southern (21+)",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-02-12",
+"end": "2027-02-12"
+},
+{
+"title": "Love in the Club (21+)",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "Effin",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-02-18",
+"end": "2027-02-18"
+},
+{
+"title": "Yoke Lore",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-02-19",
+"end": "2027-02-19"
+},
+{
+"title": "Crickets & Cicadas",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "Rare Americans",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-02-21",
+"end": "2027-02-21"
+},
+{
+"title": "Northlane",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-02-26",
+"end": "2027-02-26"
+},
+{
+"title": "Earlybirds Club (21+)",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "Twista & Bizzy Bone",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-03-01",
+"end": "2027-03-01"
+},
+{
+"title": "Niko Moon",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-03-05",
+"end": "2027-03-05"
+},
+{
+"title": "Thrown",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-03-12",
+"end": "2027-03-12"
+},
+{
+"title": "Valley",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-03-16",
+"end": "2027-03-16"
+},
+{
+"title": "Jack Kays",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-03-18",
+"end": "2027-03-18"
+},
+{
+"title": "Alex Sampson",
+"venue": "Brooklyn Bowl Philadelphia",
+"start": "2027-03-21",
+"end": "2027-03-21"
+},
+{
+"title": "Alex Jean",
+"venue": "Underground Arts",
+"start": "2026-12-27",
+"end": "2026-12-27"
+},
+{
+"title": "Recession Pop NYE Party",
+"venue": "Underground Arts",
+"start": "2026-12-31",
+"end": "2026-12-31"
+},
+{
+"title": "Grunge-a-Palooza",
+"venue": "Underground Arts",
+"start": "2027-01-02",
+"end": "2027-01-02"
+},
+{
+"title": "A Whole Lotta History",
+"venue": "Underground Arts",
+"start": "2027-01-07",
+"end": "2027-01-07"
+},
+{
+"title": "The Warped Band",
+"venue": "Underground Arts",
+"start": "2027-01-08",
+"end": "2027-01-08"
+},
+{
+"title": "Bowie & Prince Dance Party",
+"venue": "Underground Arts",
+"start": "2027-01-09",
+"end": "2027-01-09"
+},
+{
+"title": "Jess Williamson",
+"venue": "Underground Arts",
+"start": "2027-01-14",
+"end": "2027-01-14"
+},
+{
+"title": "Des Rocs",
+"venue": "Underground Arts",
+"start": "2027-01-15",
+"end": "2027-01-15"
+},
+{
+"title": "Anna von Hausswolff",
+"venue": "Underground Arts",
+"start": "2027-01-20",
+"end": "2027-01-20"
+},
+{
+"title": "Baby Jane",
+"venue": "Underground Arts",
+"start": "2027-01-21",
+"end": "2027-01-21"
+},
+{
+"title": "The TRL Party",
+"venue": "Underground Arts",
+"start": "2027-01-22",
+"end": "2027-01-22"
+},
+{
+"title": "Dead Pioneers",
+"venue": "Underground Arts",
+"start": "2027-01-23",
+"end": "2027-01-23"
+},
+{
+"title": "Subculture Swap Meet",
+"venue": "Underground Arts",
+"start": "2027-01-24",
+"end": "2027-01-24"
+},
+{
+"title": "Wolves In The Throne Room",
+"venue": "Underground Arts",
+"start": "2027-01-25",
+"end": "2027-01-25"
+},
+{
+"title": "Broadway Rave",
+"venue": "Underground Arts",
+"start": "2027-01-29",
+"end": "2027-01-29"
+},
+{
+"title": "Discotopia with Robert Drake",
+"venue": "Underground Arts",
+"start": "2027-01-30",
+"end": "2027-01-30"
+},
+{
+"title": "Syd & Olivia live",
+"venue": "Underground Arts",
+"start": "2027-01-31",
+"end": "2027-01-31"
+},
+{
+"title": "Subterranean Dissonance Fest",
+"venue": "Underground Arts",
+"start": "2027-02-05",
+"end": "2027-02-06",
+"days": [
+"2027-02-05",
+"2027-02-06"
+]
+},
+{
+"title": "Dam Swindle",
+"venue": "Underground Arts",
+"start": "2027-02-11",
+"end": "2027-02-11"
+},
+{
+"title": "Bloodrave: Valentines",
+"venue": "Underground Arts",
+"start": "2027-02-12",
+"end": "2027-02-12"
+},
+{
+"title": "High June",
+"venue": "Underground Arts",
+"start": "2027-02-17",
+"end": "2027-02-17"
+},
+{
+"title": "Onslaught",
+"venue": "Underground Arts",
+"start": "2027-02-18",
+"end": "2027-02-18"
+},
+{
+"title": "Twin Peaks Dance Party",
+"venue": "Underground Arts",
+"start": "2027-02-19",
+"end": "2027-02-19"
+},
+{
+"title": "York Street Hustle",
+"venue": "Underground Arts",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "Raynes",
+"venue": "Underground Arts",
+"start": "2027-02-21",
+"end": "2027-02-21"
+},
+{
+"title": "BabyTron",
+"venue": "Underground Arts",
+"start": "2027-02-22",
+"end": "2027-02-22"
+},
+{
+"title": "strongboi",
+"venue": "Underground Arts",
+"start": "2027-02-23",
+"end": "2027-02-23"
+},
+{
+"title": "Galdive + rum.gold",
+"venue": "Underground Arts",
+"start": "2027-02-24",
+"end": "2027-02-24"
+},
+{
+"title": "Little Big",
+"venue": "Underground Arts",
+"start": "2027-02-25",
+"end": "2027-02-25"
+},
+{
+"title": "Surfer Girl",
+"venue": "Underground Arts",
+"start": "2027-02-26",
+"end": "2027-02-26"
+},
+{
+"title": "Bumpin Uglies",
+"venue": "Underground Arts",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "Jordan, Jesse, Go!",
+"venue": "Underground Arts",
+"start": "2027-03-03",
+"end": "2027-03-03"
+},
+{
+"title": "Backrooms Rave",
+"venue": "Underground Arts",
+"start": "2027-03-05",
+"end": "2027-03-05"
+},
+{
+"title": "Night of 1000 Kates",
+"venue": "Underground Arts",
+"start": "2027-03-06",
+"end": "2027-03-06"
+},
+{
+"title": "Victor Jones",
+"venue": "Underground Arts",
+"start": "2027-03-09",
+"end": "2027-03-09"
+},
+{
+"title": "Knapsack",
+"venue": "Underground Arts",
+"start": "2027-03-13",
+"end": "2027-03-13"
+},
+{
+"title": "Valencia Grace",
+"venue": "Underground Arts",
+"start": "2027-03-19",
+"end": "2027-03-19"
+},
+{
+"title": "Koo Koo",
+"venue": "Underground Arts",
+"start": "2027-03-21",
+"end": "2027-03-21"
+},
+{
+"title": "Gang Of Four",
+"venue": "Underground Arts",
+"start": "2027-03-23",
+"end": "2027-03-23"
+},
+{
+"title": "Splintered Sunlight",
+"venue": "Ardmore Music Hall",
+"start": "2026-12-26",
+"end": "2026-12-26"
+},
+{
+"title": "Start Making Sense",
+"venue": "Ardmore Music Hall",
+"start": "2026-12-27",
+"end": "2026-12-27"
+},
+{
+"title": "Melvin Seals & JGB",
+"venue": "Ardmore Music Hall",
+"start": "2026-12-30",
+"end": "2026-12-31",
+"days": [
+"2026-12-30",
+"2026-12-31"
+]
+},
+{
+"title": "NYE Daytime Family Jam",
+"venue": "Ardmore Music Hall",
+"start": "2026-12-31",
+"end": "2026-12-31"
+},
+{
+"title": "Southern Rock Night",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-02",
+"end": "2027-01-02"
+},
+{
+"title": "Zoso",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-07",
+"end": "2027-01-07"
+},
+{
+"title": "The Bowie 80th Birthday Bash",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-08",
+"end": "2027-01-08"
+},
+{
+"title": "The Ledbetters",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-09",
+"end": "2027-01-09"
+},
+{
+"title": "Countdown to Ecstasy",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-14",
+"end": "2027-01-14"
+},
+{
+"title": "Unforgettable Fire",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-15",
+"end": "2027-01-15"
+},
+{
+"title": "Tell Me Lies",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-16",
+"end": "2027-01-16"
+},
+{
+"title": "Crystal Ship",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-17",
+"end": "2027-01-17"
+},
+{
+"title": "G. Love & Special Sauce (sold out)",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-21",
+"end": "2027-01-21"
+},
+{
+"title": "Pink Talking Fish",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-22",
+"end": "2027-01-23",
+"days": [
+"2027-01-22",
+"2027-01-23"
+]
+},
+{
+"title": "Rayland Baxter",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-24",
+"end": "2027-01-24"
+},
+{
+"title": "Donna The Buffalo",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-27",
+"end": "2027-01-27"
+},
+{
+"title": "moe.",
+"venue": "Ardmore Music Hall",
+"start": "2027-01-28",
+"end": "2027-01-31"
+},
+{
+"title": "moe.",
+"venue": "Ardmore Music Hall",
+"start": "2027-02-03",
+"end": "2027-02-06"
+},
+{
+"title": "Silverada",
+"venue": "Ardmore Music Hall",
+"start": "2027-02-07",
+"end": "2027-02-07"
+},
+{
+"title": "Lettuce",
+"venue": "Ardmore Music Hall",
+"start": "2027-02-11",
+"end": "2027-02-13"
+},
+{
+"title": "Dave Matthews Tribute Band",
+"venue": "Ardmore Music Hall",
+"start": "2027-02-19",
+"end": "2027-02-19"
+},
+{
+"title": "The Amish Outlaws",
+"venue": "Ardmore Music Hall",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "Osler Circle",
+"venue": "Ardmore Music Hall",
+"start": "2027-02-21",
+"end": "2027-02-21"
+},
+{
+"title": "Red NOT Chili Peppers",
+"venue": "Ardmore Music Hall",
+"start": "2027-02-25",
+"end": "2027-02-25"
+},
+{
+"title": "Splintered Sunlight",
+"venue": "Ardmore Music Hall",
+"start": "2027-02-26",
+"end": "2027-02-26"
+},
+{
+"title": "PMA",
+"venue": "Ardmore Music Hall",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "Irish Mist",
+"venue": "Ardmore Music Hall",
+"start": "2027-02-28",
+"end": "2027-02-28"
+},
+{
+"title": "North Mississippi Allstars",
+"venue": "Ardmore Music Hall",
+"start": "2027-03-04",
+"end": "2027-03-04"
+},
+{
+"title": "SunSquabi",
+"venue": "Ardmore Music Hall",
+"start": "2027-03-05",
+"end": "2027-03-05"
+},
+{
+"title": "Hank Azaria and The EZ Street Band",
+"venue": "Ardmore Music Hall",
+"start": "2027-03-11",
+"end": "2027-03-11"
+},
+{
+"title": "Anders Osborne + Cris Jacobs Band",
+"venue": "Ardmore Music Hall",
+"start": "2027-03-12",
+"end": "2027-03-12"
+},
+{
+"title": "Mary Gauthier",
+"venue": "Ardmore Music Hall",
+"start": "2027-03-16",
+"end": "2027-03-16"
+},
+{
+"title": "The Travelin' McCourys",
+"venue": "Ardmore Music Hall",
+"start": "2027-03-17",
+"end": "2027-03-17"
+},
+{
+"title": "Marcy Playground + Wheatus",
+"venue": "Ardmore Music Hall",
+"start": "2027-03-21",
+"end": "2027-03-21"
+},
+{
+"title": "Stand By Me",
+"venue": "Keswick Theatre",
+"start": "2027-01-08",
+"end": "2027-01-08"
+},
+{
+"title": "Bubba Bash 2027",
+"venue": "Keswick Theatre",
+"start": "2027-01-09",
+"end": "2027-01-09"
+},
+{
+"title": "Zedek Mouloud",
+"venue": "Keswick Theatre",
+"start": "2027-01-10",
+"end": "2027-01-10"
+},
+{
+"title": "Night Ranger",
+"venue": "Keswick Theatre",
+"start": "2027-01-14",
+"end": "2027-01-14"
+},
+{
+"title": "Bored Teachers",
+"venue": "Keswick Theatre",
+"start": "2027-01-21",
+"end": "2027-01-21"
+},
+{
+"title": "The Genesis Show",
+"venue": "Keswick Theatre",
+"start": "2027-01-22",
+"end": "2027-01-23",
+"days": [
+"2027-01-22",
+"2027-01-23"
+]
+},
+{
+"title": "Who's Bad",
+"venue": "Keswick Theatre",
+"start": "2027-01-29",
+"end": "2027-01-29"
+},
+{
+"title": "Hollywood Nights",
+"venue": "Keswick Theatre",
+"start": "2027-01-30",
+"end": "2027-01-30"
+},
+{
+"title": "Lez Zeppelin",
+"venue": "Keswick Theatre",
+"start": "2027-02-06",
+"end": "2027-02-06"
+},
+{
+"title": "Little River Band",
+"venue": "Keswick Theatre",
+"start": "2027-02-12",
+"end": "2027-02-12"
+},
+{
+"title": "All You Need Is John",
+"venue": "Keswick Theatre",
+"start": "2027-02-13",
+"end": "2027-02-13"
+},
+{
+"title": "Doc Meets World",
+"venue": "Keswick Theatre",
+"start": "2027-02-18",
+"end": "2027-02-18"
+},
+{
+"title": "Maxim Galkin",
+"venue": "Keswick Theatre",
+"start": "2027-02-19",
+"end": "2027-02-19"
+},
+{
+"title": "Always Jovi",
+"venue": "Keswick Theatre",
+"start": "2027-02-20",
+"end": "2027-02-20"
+},
+{
+"title": "Amber Autry (two shows)",
+"venue": "Keswick Theatre",
+"start": "2027-02-26",
+"end": "2027-02-26"
+},
+{
+"title": "Montell Jordan",
+"venue": "Keswick Theatre",
+"start": "2027-02-27",
+"end": "2027-02-27"
+},
+{
+"title": "Svyatoslav Vakarchuk",
+"venue": "Keswick Theatre",
+"start": "2027-02-28",
+"end": "2027-02-28"
+},
+{
+"title": "The High Kings",
+"venue": "Keswick Theatre",
+"start": "2027-03-03",
+"end": "2027-03-03"
+},
+{
+"title": "Red Hot Chilli Pipers",
+"venue": "Keswick Theatre",
+"start": "2027-03-04",
+"end": "2027-03-04"
+},
+{
+"title": "Spyro Gyra",
+"venue": "Keswick Theatre",
+"start": "2027-03-05",
+"end": "2027-03-05"
+},
+{
+"title": "tribute to James Taylor, Carly Simon & Carole King",
+"venue": "Keswick Theatre",
+"start": "2027-03-06",
+"end": "2027-03-06"
+},
+{
+"title": "Quiet Riot",
+"venue": "Keswick Theatre",
+"start": "2027-03-12",
+"end": "2027-03-12"
+},
+{
+"title": "Matthew Morrison",
+"venue": "Keswick Theatre",
+"start": "2027-03-16",
+"end": "2027-03-16"
+},
+{
+"title": "John Cleese",
+"venue": "Keswick Theatre",
+"start": "2027-03-18",
+"end": "2027-03-18"
+},
+{
+"title": "Red Rain: The Music of Peter Gabriel",
+"venue": "Keswick Theatre",
+"start": "2027-03-19",
+"end": "2027-03-19"
+},
+{
+"title": "Let's Sing Taylor",
+"venue": "Keswick Theatre",
+"start": "2027-03-21",
+"end": "2027-03-21"
+},
+{
+"title": "Philadelphia vs. Houston watch party (8:15pm)",
+"venue": "Stateside Live!",
+"start": "2026-12-24",
+"end": "2026-12-24"
+},
+{
+"title": "Holiday Music",
+"venue": "Stateside Live!",
+"start": "2026-12-26",
+"end": "2026-12-26"
+},
+{
+"title": "Lunch with Santa",
+"venue": "Stateside Live!",
+"start": "2026-12-27",
+"end": "2026-12-27"
+},
+{
+"title": "NYE Live! Philadelphia",
+"venue": "Stateside Live!",
+"start": "2026-12-31",
+"end": "2026-12-31"
+},
+{
+"title": "Winter Haus featuring Sam Blacky",
+"venue": "Stateside Live!",
+"start": "2027-01-16",
+"end": "2027-01-16"
+},
+{
+"title": "R&B Block Party",
+"venue": "Stateside Live!",
+"start": "2027-01-17",
+"end": "2027-01-17"
+},
+{
+"title": "Winter Haus featuring Nic Vans",
+"venue": "Stateside Live!",
+"start": "2027-02-06",
+"end": "2027-02-06"
+},
+{
+"title": "Girls Night Out: Male Revue",
+"venue": "Stateside Live!",
+"start": "2027-02-12",
+"end": "2027-02-12"
+},
+{
+"title": "Penn Symphony Orchestra (3:00pm)",
+"venue": "Irvine Auditorium",
+"start": "2027-01-31",
+"end": "2027-01-31"
+},
+{
+"title": "HBCU Festival",
+"venue": "Highmark Mann Center for the Performing Arts",
+"start": "2027-04-17",
+"end": "2027-04-17"
+},
+{
+"title": "Fontaines D.C",
+"venue": "Highmark Mann Center for the Performing Arts",
+"start": "2027-04-24",
+"end": "2027-04-24"
+},
+{
+"title": "Kings of Leon",
+"venue": "Highmark Mann Center for the Performing Arts",
+"start": "2027-05-12",
+"end": "2027-05-12"
+},
+{
+"title": "Two Friends",
+"venue": "Highmark Mann Center for the Performing Arts",
+"start": "2027-06-04",
+"end": "2027-06-04"
+},
+{
+"title": "Third Eye Blind & 311",
+"venue": "Highmark Mann Center for the Performing Arts",
+"start": "2027-07-09",
+"end": "2027-07-09"
+},
+{
+"title": "Matchbox Twenty",
+"venue": "Highmark Mann Center for the Performing Arts",
+"start": "2027-07-17",
+"end": "2027-07-17"
+},
+{
+"title": "Leon Bridges",
+"venue": "Highmark Mann Center for the Performing Arts",
+"start": "2027-07-28",
+"end": "2027-07-28"
+},
+{
+"title": "All Time Low",
+"venue": "Highmark Mann Center for the Performing Arts",
+"start": "2027-08-13",
+"end": "2027-08-13"
+},
+{
+"title": "A Perfect Circle",
+"venue": "Freedom Mortgage Pavilion",
+"start": "2027-04-30",
+"end": "2027-04-30"
+},
+{
+"title": "MMRBQ 2027",
+"venue": "Freedom Mortgage Pavilion",
+"start": "2027-05-22",
+"end": "2027-05-22"
+},
+{
+"title": "Papa Roach",
+"venue": "Freedom Mortgage Pavilion",
+"start": "2027-06-03",
+"end": "2027-06-03"
+},
+{
+"title": "Megadeth",
+"venue": "Freedom Mortgage Pavilion",
+"start": "2027-06-13",
+"end": "2027-06-13"
+},
+{
+"title": "Deftones",
+"venue": "Freedom Mortgage Pavilion",
+"start": "2027-06-15",
+"end": "2027-06-15"
+},
+{
+"title": "Creed",
+"venue": "Freedom Mortgage Pavilion",
+"start": "2027-07-30",
+"end": "2027-07-30"
+},
+{
+"title": "Free First Sunday Family Day",
+"venue": "Barnes Foundation",
+"start": "2027-01-03",
+"end": "2027-01-03"
+},
+{
+"title": "Fridays After 5",
+"venue": "PAFA",
+"start": "2027-01-08",
+"end": "2027-01-08"
+},
+{
+"title": "Ben Franklin's 321st Birthday Bash",
+"venue": "The Franklin Institute",
+"start": "2027-01-16",
+"end": "2027-01-16"
+},
+{
+"title": "Martin Luther King Jr. Weekend",
+"venue": "Museum of the American Revolution",
+"start": "2027-01-16",
+"end": "2027-01-18"
+},
+{
+"title": "Winter Break Programming",
+"venue": "National Constitution Center",
+"start": "2026-12-26",
+"end": "2027-01-03"
+},
+{
+"title": "Famous Philly Firsts Trivia Night",
+"venue": "National Constitution Center",
+"start": "2026-12-26",
+"end": "2026-12-26"
+},
+{
+"title": "Kwanzaa Celebration",
+"venue": "Penn Museum",
+"start": "2026-12-27",
+"end": "2026-12-27"
+},
+{
+"title": "Up Late with the Sphinx",
+"venue": "Penn Museum",
+"start": "2027-01-16",
+"end": "2027-01-16"
+},
+{
+"title": "CultureFest! Lunar New Year",
+"venue": "Penn Museum",
+"start": "2027-01-30",
+"end": "2027-01-30"
+},
+{
+"title": "Martin Luther King Jr. Weekend",
+"venue": "Eastern State Penitentiary",
+"start": "2027-01-15",
+"end": "2027-01-15"
+},
+{
+"title": "Kwanzaa Celebration",
+"venue": "Please Touch Museum",
+"start": "2026-12-28",
+"end": "2026-12-28"
+},
+{
+"title": "Countdown to New Year",
+"venue": "Please Touch Museum",
+"start": "2026-12-31",
+"end": "2026-12-31"
+},
+{
+"title": "Rubber Ducky Day",
+"venue": "Please Touch Museum",
+"start": "2027-01-09",
+"end": "2027-01-09"
+},
+{
+"title": "Angela Duckworth",
+"venue": "Free Library, Parkway Central",
+"start": "2027-01-12",
+"end": "2027-01-12"
+},
+{
+"title": "Nicole Dennis-Benn",
+"venue": "Free Library, Parkway Central",
+"start": "2027-01-14",
+"end": "2027-01-14"
+},
+{
+"title": "June Cohen",
+"venue": "Free Library, Parkway Central",
+"start": "2027-01-19",
+"end": "2027-01-19"
+},
+{
+"title": "Min Jin Lee",
+"venue": "Free Library, Parkway Central",
+"start": "2027-01-27",
+"end": "2027-01-27"
+},
+{
+"title": "Tamron Hall",
+"venue": "Free Library, Parkway Central",
+"start": "2027-02-04",
+"end": "2027-02-04"
+},
+{
+"title": "Farah Jasmine Griffin",
+"venue": "Free Library, Parkway Central",
+"start": "2027-02-11",
+"end": "2027-02-11"
+},
+{
+"title": "Celebrate! New Year's Eve",
+"venue": "Longwood Gardens",
+"start": "2026-12-31",
+"end": "2026-12-31"
+},
+{
+"title": "Thomas Ospital organ concert",
+"venue": "Longwood Gardens",
+"start": "2027-01-20",
+"end": "2027-01-20"
+}
+],
+"holidays": [
+{
+"title": "New Year's Eve",
+"start": "2026-12-31",
+"end": "2026-12-31"
+},
+{
+"title": "Mummers Parade",
+"venue": "Broad Street, City Hall to Washington Avenue",
+"start": "2027-01-01",
+"end": "2027-01-01"
+},
+{
+"title": "Martin Luther King Jr. weekend",
+"start": "2027-01-16",
+"end": "2027-01-18"
+},
+{
+"title": "Lunar New Year",
+"start": "2027-02-06",
+"end": "2027-02-06"
+},
+{
+"title": "Valentine's Day",
+"start": "2027-02-14",
+"end": "2027-02-14"
+},
+{
+"title": "St. Patrick's Day",
+"start": "2027-03-17",
+"end": "2027-03-17"
+},
+{
+"title": "Easter",
+"start": "2027-03-28",
+"end": "2027-03-28"
+},
+{
+"title": "Cinco de Mayo",
+"start": "2027-05-05",
+"end": "2027-05-05"
+},
+{
+"title": "Mother's Day",
+"start": "2027-05-09",
+"end": "2027-05-09"
+},
+{
+"title": "Memorial Day weekend",
+"start": "2027-05-29",
+"end": "2027-05-31"
+}
+]
+}
